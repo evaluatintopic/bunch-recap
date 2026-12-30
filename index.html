@@ -103,7 +103,7 @@ main{min-height:100dvh;max-width:1000px;margin:auto;padding:28px 20px 40px;displ
     <input id="one" class="file" type="file" accept="image/*" tabindex="-1" aria-label="사진 교체">
   </div>
 </div></main>
-<div id="tools" role="toolbar" aria-label="사진 편집" hidden><button id="crop" type="button">위치</button><label id="swap" for="one" role="button" tabindex="0">교체</label><button id="mid" type="button"></button><button id="del" type="button">삭제</button></div>
+<div id="tools" role="toolbar" aria-label="사진 편집" hidden><button id="crop" type="button">자르기</button><label id="swap" for="one" role="button" tabindex="0">교체</label><button id="mid" type="button"></button><button id="del" type="button">삭제</button></div>
 <style>
 dialog{width:min(88vw,360px);border:0;border-radius:28px;background:#161616;color:var(--ink);padding:20px}
 dialog::backdrop{background:#000d}
@@ -111,7 +111,7 @@ dialog::backdrop{background:#000d}
 #zoom{width:100%;height:44px;margin:12px 0 4px;accent-color:var(--ink)}
 dialog div{display:flex;justify-content:space-between}
 </style>
-<dialog id="dlg" aria-label="사진 위치 맞추기"><canvas id="cv" width="508" height="508"></canvas>
+<dialog id="dlg" aria-label="사진 자르기"><canvas id="cv" width="508" height="508"></canvas>
 <input id="zoom" type="range" min="1" max="3" step="0.01" aria-label="확대">
 <div><button id="cno" type="button" style="color:var(--dim)">취소</button><button id="cok" type="button">완료</button></div></dialog>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" media="print" onload="this.media='all'">
